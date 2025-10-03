@@ -1,0 +1,53 @@
+# Navegar al directorio del proyecto
+cd /Users/mymac/Desktop/ClaseDatosMasivos/CLASE-HADOOP-PRACTICA
+
+# Crear .gitignore con el dataset incluido
+cat > .gitignore << 'EOF'
+# Archivos de backup
+backup-*/
+BACKUP-*.md
+
+# Dataset grande (151MB) - no subir a Git
+datasets/
+*.csv
+
+# Archivos temporales
+*.tmp
+*.log
+*.swp
+*.swo
+
+# Directorios de salida de Hadoop
+outputs/
+output/
+
+# Archivos de Java compilados
+*.class
+*.jar
+
+# Archivos de IDE
+.vscode/
+.idea/
+*.iml
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de logs
+logs/
+*.log
+
+# Archivos de Docker
+.dockerignore
+
+# Archivos de Python (si los usas)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+EOF
